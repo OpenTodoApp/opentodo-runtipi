@@ -1,0 +1,50 @@
+{
+  "name": "OpenTodo Read",
+  "id": "opentodo-read",
+  "available": true,
+  "exposable": true,
+  "dynamic_config": true,
+  "port": 8401,
+  "tipi_version": 2,
+  "version": "0.2.0",
+  "categories": [
+    "utilities"
+  ],
+  "short_desc": "Everything you follow, down to five a day.",
+  "description": "A self-hosted reader: everything you follow, down to five articles a day, and a memory of what you keep.",
+  "author": "pixari",
+  "source": "https://github.com/OpenTodoApp/OpenTodoRead",
+  "website": "https://read.open-todo.app",
+  "form_fields": [
+    {
+      "type": "password",
+      "label": "Setup code",
+      "hint": "Choose 12 characters or more: the first visit asks for it to make your account.",
+      "min": 12,
+      "required": true,
+      "env_variable": "OTR_SETUP_CODE"
+    },
+    {
+      "type": "url",
+      "label": "Address",
+      "hint": "The https address people open, such as https://read.example.com. Leave it empty when you open Read by the server's address.",
+      "required": false,
+      "env_variable": "OTR_PUBLIC_URL"
+    },
+    {
+      "type": "boolean",
+      "label": "Feeds on my network",
+      "hint": "Lets Read fetch feeds from your own network.",
+      "required": false,
+      "default": false,
+      "env_variable": "OTR_ALLOW_PRIVATE"
+    }
+  ],
+  "supported_architectures": [
+    "arm64",
+    "amd64"
+  ],
+  "created_at": 1797811200000,
+  "updated_at": 1797811200000,
+  "min_tipi_version": "4.7.0"
+}
