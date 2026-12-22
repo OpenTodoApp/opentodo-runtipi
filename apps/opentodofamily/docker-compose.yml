@@ -9,7 +9,7 @@ services:
     volumes:
       - ${APP_DATA_DIR}/data:/data
   opentodofamily:
-    image: ghcr.io/opentodoapp/opentodofamily:0.6.0
+    image: ghcr.io/opentodoapp/opentodofamily:0.7.0
     restart: unless-stopped
     depends_on:
       opentodofamily-init:
