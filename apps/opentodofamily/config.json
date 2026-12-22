@@ -6,7 +6,7 @@
   "dynamic_config": true,
   "port": 8419,
   "tipi_version": 1,
-  "version": "0.6.0",
+  "version": "0.7.0",
   "categories": [
     "utilities"
   ],
