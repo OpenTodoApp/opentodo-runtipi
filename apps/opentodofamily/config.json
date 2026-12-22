@@ -1,0 +1,41 @@
+{
+  "name": "OpenTodoFamily",
+  "id": "opentodofamily",
+  "available": true,
+  "exposable": true,
+  "dynamic_config": true,
+  "port": 8419,
+  "tipi_version": 1,
+  "version": "0.6.0",
+  "categories": [
+    "utilities"
+  ],
+  "short_desc": "The home you share, on your own OpenTodo",
+  "description": "OpenTodoFamily is for the people you live with: who does what today, a shopping list sorted by aisle that works in the store without a network, meals, and a screen for the kitchen. It needs an OpenTodo, version 1.18 or later, on this server or anywhere it can reach; everything is kept there. Open it and enter the setup code. Then give the address of your OpenTodo, as this server reaches it, and sign in with the account that owns the workspace of your home.",
+  "author": "OpenTodo",
+  "source": "https://github.com/OpenTodoApp/OpenTodoFamily",
+  "website": "https://github.com/OpenTodoApp/OpenTodoFamily",
+  "form_fields": [
+    {
+      "type": "random",
+      "label": "Setup code",
+      "hint": "The app asks for it when you connect your home.",
+      "min": 16,
+      "env_variable": "OTF_SETUP_CODE"
+    },
+    {
+      "type": "url",
+      "label": "Address",
+      "hint": "The address people open, such as https://family.example.com. Left empty, it is the one where you connect the home. Set it to move to another one, for example to https.",
+      "required": false,
+      "env_variable": "OTF_PUBLIC_URL"
+    }
+  ],
+  "supported_architectures": [
+    "arm64",
+    "amd64"
+  ],
+  "created_at": 1797465600000,
+  "updated_at": 1797465600000,
+  "min_tipi_version": "4.7.0"
+}
