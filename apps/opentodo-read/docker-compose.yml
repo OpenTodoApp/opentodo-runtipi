@@ -1,6 +1,6 @@
 services:
   opentodo-read:
-    image: ghcr.io/opentodoapp/opentodoread:0.6.0
+    image: ghcr.io/opentodoapp/opentodoread:0.7.0
     restart: unless-stopped
     environment:
       OTR_PUBLIC_URL: ${OTR_PUBLIC_URL:-}
