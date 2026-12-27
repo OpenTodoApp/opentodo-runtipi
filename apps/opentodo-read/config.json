@@ -5,8 +5,8 @@
   "exposable": true,
   "dynamic_config": true,
   "port": 8401,
-  "tipi_version": 8,
-  "version": "0.8.0",
+  "tipi_version": 9,
+  "version": "0.9.0",
   "categories": [
     "utilities"
   ],
@@ -45,6 +45,6 @@
     "amd64"
   ],
   "created_at": 1797811200000,
-  "updated_at": 1798243200000,
+  "updated_at": 1798329600000,
   "min_tipi_version": "4.7.0"
 }
