@@ -5,8 +5,9 @@ This is [OpenTodo](https://open-todo.app)'s app store for [Runtipi](https://runt
 - **OpenTodo**: an open-source, local-first task manager that runs on your own server.
 - **OpenTodoFamily**: chores, shopping and meals for the people you live with, on your OpenTodo.
 - **OpenTodo Read**: a self-hosted reader.
+- **OpenTodo Wall**: pictures, notes, links and tasks side by side, on walls of your own.
 
-OpenTodo's files are published from [`deploy/runtipi/upstream/`](https://github.com/OpenTodoApp/OpenTodo/tree/main/deploy/runtipi/upstream) in the OpenTodo repository, the others from [OpenTodoFamily](https://github.com/OpenTodoApp/OpenTodoFamily/tree/main/deploy/runtipi) and [OpenTodoRead](https://github.com/OpenTodoApp/OpenTodoRead/tree/main/deploy/runtipi); change them there.
+OpenTodo's files are published from [`deploy/runtipi/upstream/`](https://github.com/OpenTodoApp/OpenTodo/tree/main/deploy/runtipi/upstream) in the OpenTodo repository, the others from [OpenTodoFamily](https://github.com/OpenTodoApp/OpenTodoFamily/tree/main/deploy/runtipi), [OpenTodoRead](https://github.com/OpenTodoApp/OpenTodoRead/tree/main/deploy/runtipi) and [OpenTodoWall](https://github.com/OpenTodoApp/OpenTodoWall/tree/main/deploy/runtipi); change them there.
 
 ## Add the store to Runtipi
 
