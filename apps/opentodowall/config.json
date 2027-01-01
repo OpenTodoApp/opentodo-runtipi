@@ -1,0 +1,49 @@
+{
+  "name": "OpenTodo Wall",
+  "id": "opentodowall",
+  "available": true,
+  "exposable": true,
+  "dynamic_config": true,
+  "port": 8421,
+  "tipi_version": 1,
+  "version": "0.1.0",
+  "categories": [
+    "utilities"
+  ],
+  "short_desc": "Everything that belongs together, on one wall",
+  "description": "OpenTodo Wall is a visual board that never ends: pictures, notes, links, colours, drawings and tasks, and walls inside walls. It works without a network, remembers every step, and shares a wall with a link. Connect OpenTodo for your tasks and Read for your articles, or use it alone. Open it and make your account with the setup code.",
+  "author": "OpenTodo",
+  "source": "https://github.com/OpenTodoApp/OpenTodoWall",
+  "website": "https://github.com/OpenTodoApp/OpenTodoWall",
+  "form_fields": [
+    {
+      "type": "random",
+      "label": "Setup code",
+      "hint": "The app asks for it when you make your account.",
+      "min": 16,
+      "env_variable": "OTW_SETUP_CODE"
+    },
+    {
+      "type": "boolean",
+      "label": "Apps on my network",
+      "hint": "true lets Wall connect to an OpenTodo or Read on a private address, such as http://192.168.1.10:8080.",
+      "required": false,
+      "default": false,
+      "env_variable": "OTW_ALLOW_PRIVATE"
+    },
+    {
+      "type": "url",
+      "label": "Address",
+      "hint": "The address people open, such as https://wall.example.com. Left empty, any address of this server works. Set it on a server the internet reaches.",
+      "required": false,
+      "env_variable": "OTW_PUBLIC_URL"
+    }
+  ],
+  "supported_architectures": [
+    "arm64",
+    "amd64"
+  ],
+  "created_at": 1798675200000,
+  "updated_at": 1798675200000,
+  "min_tipi_version": "4.7.0"
+}
