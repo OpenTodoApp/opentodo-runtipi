@@ -1,7 +1,7 @@
 # Written by scripts/deploy.mjs.
 services:
   opentodofamily-init:
-    image: busybox:1.37.0
+    image: busybox:1.38.0
     user: "0:0"
     command: ["chown", "-R", "65532:65532", "/data"]
     network_mode: none

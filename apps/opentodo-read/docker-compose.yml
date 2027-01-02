@@ -16,7 +16,7 @@ services:
       internal_port: 8080
   # Runtipi makes the data folder owned by root, and Read runs as user 65532: the folder is handed over first.
   opentodo-read-init:
-    image: busybox:1.37.0
+    image: busybox:1.38.0
     command: ["chown", "-R", "65532:65532", "/data"]
     restart: "no"
     volumes:
